@@ -98,7 +98,7 @@ Changes will be posted on this page with an updated effective date.
 If you have any questions or concerns about this Privacy Policy, please contact us:
 
 **Email:** proudindian.tech.person@gmail.com  
-**Developer / Company Name:** Proud Indian
+**Developer / Company Name:** Sachin
 
 ---
 
